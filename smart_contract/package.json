@@ -1,0 +1,16 @@
+{
+  "name": "votechain-x-smart-contracts",
+  "version": "0.1.0",
+  "devDependencies": {
+    "dotenv": "^16.0.0",
+    "@openzeppelin/contracts": "^4.9.0",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.12.7"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  }
+}
